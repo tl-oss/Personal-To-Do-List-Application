@@ -1,0 +1,15 @@
+请仔细看项目结构，项目中 index.html, main.tsx, App.tsx 和 index.css 为核心代码的架构已经完成，
+现在请完善 Todo 的核心逻辑：
+[Requirement]
+1. 帮我构造一组初始数据（mock data）。
+2. 实现 addTodo 函数：添加新任务到列表顶部。
+3. 实现 toggleTodo 函数：切换完成状态。
+4. 实现 deleteTodo 函数：删除任务。
+5.初始化时从 LocalStorage 读取 'vibe-todo-data'。
+6. 当 todos 发生变化时，自动同步到 LocalStorage。
+[Constraints]
+- 使用 React useState 管理状态。
+- **ID 生成**：为简化起见，使用浏览器原生的 `crypto.randomUUID()`，不要引入额外的 uuid 库。
+- 每个 Todo 对象包含 id, text, completed, createdAt。
+- 使用 useEffect 实现副作用。
+- 注意处理 JSON 解析失败的异常情况。
